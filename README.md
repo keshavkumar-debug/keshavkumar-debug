@@ -1,11 +1,10 @@
-# Hi 👋, I'm Keshav Kumar
+<h1 align="center">Hi 👋, I'm Keshav Kumar</h1>
 
 - 🔭 I’m currently working on **MERN Stack and Generative AI projects**
 - 👯 I’m looking to collaborate on **Web Development and AI-based projects**
 - 👨‍💻 All of my projects are available at [My GitHub Profile](https://github.com/keshavkumar-debug)
 - 💬 Ask me about **JAVA, DSA, JavaScript and MERN Stack**
 - 📫 How to reach me **[keshavkumar935053@gmail.com](mailto:keshavkumar935053@gmail.com)**
-- ⚡ Fun fact **I love learning new technologies.**
 ---
 <h3 align="center">🐍 My Contributions</h3>
 <p align="center">
@@ -62,11 +61,6 @@
 </p>
 
 ---
-
-<h3 align="center">📊 GitHub Statistics</h3>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=keshavkumar-debug&show_icons=true&locale=en&theme=tokyonight" alt="GitHub Stats" />
-</p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=keshavkumar-debug&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="Top Languages" />
