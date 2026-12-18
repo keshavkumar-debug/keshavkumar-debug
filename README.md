@@ -1,9 +1,5 @@
 # Hi 👋, I'm Keshav Kumar
 
-\<p align="left">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=keshavkumar-debug&label=Profile%20views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=keshavkumar-debug\&label=Profile%20views\&color=0e75b6\&style=flat)" alt="keshavkumar-debug" />
-\</p>
-
 - 🔭 I’m currently working on **MERN Stack and Generative AI projects**
 - 👯 I’m looking to collaborate on **Web Development and AI-based projects**
 - 👨‍💻 All of my projects are available at [My GitHub Profile](https://github.com/keshavkumar-debug)
