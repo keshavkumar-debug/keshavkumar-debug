@@ -21,8 +21,6 @@
 
 \<p>   \<img align="left" src="[https://github-readme-stats.vercel.app/api/top-langs?username=keshavkumar-debug&show_icons=true&locale=en&layout=compact](https://github-readme-stats.vercel.app/api/top-langs?username=keshavkumar-debug\&show_icons=true\&locale=en\&layout=compact)" alt="keshavkumar-debug" /> \</p>
 
-\<p>   \<img align="center" src="[https://github-readme-stats.vercel.app/api?username=keshavkumar-debug&show_icons=true&locale=en](https://github-readme-stats.vercel.app/api?username=keshavkumar-debug\&show_icons=true\&locale=en)" alt="keshavkumar-debug" /> \</p>
-
-\<h3 align="center">🐍 My Contributions\</h3>
-
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/keshavkumar-debug/keshavkumar-debug/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/keshavkumar-debug/keshavkumar-debug/output/github-contribution-grid-snake.svg)" alt="Contribution Snake Animation" /> \</p>
+\<p>
+&#x20; \<img align="center" src="[https://github-readme-stats.vercel.app/api?username=keshavkumar-debug&show_icons=true&locale=en](https://github-readme-stats.vercel.app/api?username=keshavkumar-debug\&show_icons=true\&locale=en)" alt="keshavkumar-debug" />
+\</p>
