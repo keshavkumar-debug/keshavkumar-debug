@@ -1,37 +1,24 @@
 # Hi 👋, I'm Keshav Kumar
 
----
-
-<h3 align="center">🐍 My Contributions</h3>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/keshavkumar-debug/keshavkumar-debug/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation" />
-</p>
-
 - 🔭 I’m currently working on **MERN Stack and Generative AI projects**
 - 👯 I’m looking to collaborate on **Web Development and AI-based projects**
 - 👨‍💻 All of my projects are available at [My GitHub Profile](https://github.com/keshavkumar-debug)
 - 💬 Ask me about **JAVA, DSA, JavaScript and MERN Stack**
 - 📫 How to reach me **[keshavkumar935053@gmail.com](mailto:keshavkumar935053@gmail.com)**
 - ⚡ Fun fact **I love learning new technologies.**
-
 ---
+<h3 align="center">🐍 My Contributions</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/keshavkumar-debug/keshavkumar-debug/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation" />
+</p>
 
 <h3 align="left">Connect with me:</h3>
 
 <p align="left">
-  <a href="https://www.linkedin.com/" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-  </a>
-  <a href="https://instagram.com/mkkkeshavksk1118" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" />
-  </a>
-  <a href="https://www.codechef.com/users/glbitm_617" target="_blank">
-    <img align="center" src="https://cdn.jsdelivr.net/npm/[simple-icons@3.1.0](mailto:simple-icons@3.1.0)/icons/codechef.svg" alt="CodeChef" height="30" width="40" />
-  </a>
-  <a href="https://www.leetcode.com/keshav_kumar2007" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode" height="30" width="40" />
-  </a>
+<a href="https://linkedin.com/in/keshav kumar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="keshav kumar" height="30" width="40" /></a>
+<a href="https://instagram.com/mkkkeshavksk1118" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="mkkkeshavksk1118" height="30" width="40" /></a>
+<a href="https://www.codechef.com/users/glbitm_617" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="glbitm_617" height="30" width="40" /></a>
+<a href="https://www.leetcode.com/keshav_kumar2007" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="keshav_kumar2007" height="30" width="40" /></a>
 </p>
 
 ---
@@ -77,7 +64,6 @@
 ---
 
 <h3 align="center">📊 GitHub Statistics</h3>
-
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=keshavkumar-debug&show_icons=true&locale=en&theme=tokyonight" alt="GitHub Stats" />
 </p>
